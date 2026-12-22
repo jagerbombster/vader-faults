@@ -1,5 +1,5 @@
 const prefix = 'fault-lookup:' + self.registration.scope + ':';
-const version = prefix + '1';
+const version = prefix + '5';
 const files = ['index.html','styles.css','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 self.addEventListener('install', event => event.waitUntil(
   caches.open(version).then(cache => cache.addAll(files))
